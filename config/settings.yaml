@@ -1,0 +1,29 @@
+# Dot-AI Interview Coach - Global Settings
+app:
+  name: "Dot-AI Interview Coach"
+  version: "1.0.0"
+  env: "development"
+
+database:
+  db_path: "storage/database.db"
+  journal_mode: "WAL"
+  foreign_keys: true
+
+ai:
+  default_model: "gemini-2.5-flash"
+  max_retries: 3
+  timeout: 30
+
+whisper:
+  model_size: "base" # tiny, base, small, medium
+  device: "cpu"      # cpu or cuda (if GPU available)
+
+speech:
+  sample_rate: 16000
+  channels: 1
+  chunk_size: 1024
+
+ui:
+  theme: "dark"
+  window_width: 1024
+  window_height: 768
